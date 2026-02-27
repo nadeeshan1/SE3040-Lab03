@@ -1,0 +1,23 @@
+{
+  "name": "se3040-lab03",
+  "version": "1.0.0",
+  "description": "Introduction to Nodejs and github flow",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nadeeshan1/SE3040-Lab03.git"
+  },
+  "keywords": [
+    "nodejs",
+    "github"
+  ],
+  "author": "Nadeeshan R M K",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/nadeeshan1/SE3040-Lab03/issues"
+  },
+  "homepage": "https://github.com/nadeeshan1/SE3040-Lab03#readme"
+}
